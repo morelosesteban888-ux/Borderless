@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "preserve",
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@borderless/db": ["packages/db/src"],
+      "@borderless/ui": ["packages/ui/src"],
+      "@borderless/auth": ["packages/auth/src"],
+      "@borderless/stripe": ["packages/stripe/src"],
+      "@borderless/config": ["packages/config/src"]
+    }
+  },
+  "exclude": ["node_modules"]
+}

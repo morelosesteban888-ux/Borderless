@@ -1,0 +1,25 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "dist/**"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "lint": {
+      "outputs": []
+    },
+    "db:generate": {
+      "outputs": ["node_modules/.prisma/client/**"]
+    },
+    "db:push": {},
+    "db:studio": {},
+    "postinstall": {
+      "outputs": ["node_modules/.prisma/client/**"]
+    }
+  },
+  "globalEnv": ["DATABASE_URL", "NEXTAUTH_SECRET", "STRIPE_SECRET_KEY"]
+}
